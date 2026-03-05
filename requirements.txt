@@ -1,0 +1,10 @@
+opencv-python
+ultralytics
+transformers
+Pillow
+torch
+torchvision
+faiss-cpu
+sentence-transformers
+ollama
+mcp
